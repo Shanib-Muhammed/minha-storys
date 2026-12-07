@@ -1,24 +1,35 @@
-# Shiriin's little world ♡
+# Shiriin — Videography Portfolio
 
-A responsive, pastel editorial-style personal website for the Instagram creator **@storiesoffshiriin**.
+A responsive, cinematic portfolio website scaffold for Shiriin (@storiesoffshiriin). It is designed as a client-facing work showcase, with Netflix-inspired horizontal project rails, category filters, project search, a video preview dialog, an about section, services and a direct Instagram enquiry path.
 
 ## Run locally
-No build tools are required. Open `index.html` in a browser, or run a local static server:
+
+No build step is required. Open `index.html` in a browser, or run:
 
 ```bash
 python -m http.server 5500
 ```
-Then visit http://localhost:5500.
 
-## Personalise the site
-1. Replace the profile text in `index.html` with details approved by Shiriin.
-2. Replace the gradient placeholder blocks in the gallery with her photos (use images she has permission to share).
-3. Add or replace gallery cards with captions and categories. Supported categories: `everyday`, `favourites`, and `memories`.
-4. Update the Instagram links if her username changes.
-5. Add real post/reel links beside the relevant photos if desired.
+Then open http://localhost:5500.
 
-## Instagram content note
-This is a fan/personal showcase site, not an automatic Instagram mirror. Instagram does not provide a supported public API that lets an unrelated website freely copy every post, Reel, Story, and Highlight from another person's account. Private content, expired Stories, and Close Friends content are not available to the public. Ask Shiriin for the original photos/videos and permission before publishing them. For individual public posts, use Instagram's official embed/share options or link back to the original post. Never put her Instagram password or session cookie in this project.
+## Add the real portfolio content
+
+The current project titles, poster gradients and profile-photo blocks are design placeholders, not actual Instagram content.
+
+- Replace the profile placeholders in the hero and About section with Shiriin's approved profile/portrait photo.
+- In `index.html`, each `.poster-card` is one project. Replace the sample title, category, tags and poster class/artwork with the actual project details and thumbnail.
+- Add `data-video="https://..."` to a poster card to connect its preview to an MP4, YouTube or Vimeo video. For Instagram posts/Reels, add a public post link and adjust the card action to open that link, or use Instagram's official embed.
+- Add or remove poster cards freely. Search checks the project title, category and tags; filters use `data-category` values: `reels`, `events`, `brands`, and `creative`.
+- Update the services, biography, work location, booking details and contact methods with information Shiriin confirms.
+
+## Instagram and permissions
+
+This site does not automatically copy every post, Reel, Story or Highlight from another Instagram account. Use media that Shiriin owns or has permission to publish, and get approval from clients/subjects where needed. Private content, expired Stories and Close Friends content should not be republished. Do not add Instagram passwords, session cookies or private API tokens to this static website.
+
+## Search visibility
+
+The page includes a descriptive title, meta description, Open Graph metadata and basic Person structured data. For stronger local search, add her confirmed service area, accurate business name, services, contact details and individual project descriptions. Do not publish invented client names, credits or locations.
 
 ## Deploy
-This is a static site and can be deployed directly to GitHub Pages, Netlify, or Vercel. On Vercel, select the repository and use the default static settings (no build command; output directory `.`).
+
+The project is static and can be deployed to Vercel, Netlify or GitHub Pages. On Vercel, import this repository and use no build command with `.` as the output directory.
