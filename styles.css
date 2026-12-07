@@ -92,3 +92,70 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 
 /* Remove the two floating hero decorations requested */
 .hero-stamp,.hero-cross{display:none!important;}
+
+
+/* Minha Shirin — warm blush / ivory reference theme */
+:root{
+  --bg:#fffaf6;
+  --panel:#fff4ef;
+  --ink:#302421;
+  --muted:#8b7771;
+  --rose:#b87580;
+  --line:#eadbd5;
+}
+body{background:#fffaf6;color:#302421}
+.topline{background:#f4e4e4;color:#8d7779;border-color:#eadbd5}
+.header{background:#fffaf6ed;border-color:#eadbd5}
+.header.scrolled{background:#fffaf6ed;border-color:#eadbd5}
+.brand{color:#342622}
+.nav a,.header-cta,.all-work-link,footer>a:last-child{color:#66514b}
+.header-cta{border-color:#d9c5bd}
+.header-cta:hover{background:#f3e1df;border-color:#c58a91;color:#49332f}
+.hero{background:radial-gradient(ellipse at 82% 40%,#f2dfe0 0,transparent 43%),#fffaf6}
+.hero h1,.section-top h2,.about-copy h2,.services h2,.contact-section h2{color:#352723}
+.hero-description,.about-copy>p:not(.eyebrow){color:#806e68}
+.hero-bottom{color:#9a8580}
+.portrait-frame{background:#f0dcda;box-shadow:0 24px 70px #68483d20}
+.frame-index{color:#fff}
+.intro-strip{background:#f4e5e2;color:#927b76}
+.intro-strip p{color:#493631}
+.work-section,.instagram-work{background:#fffaf6}
+.section-sub{color:#8b7771}
+.work-meta{border-color:#eadbd5;color:#a17f80}
+.search-box{border-color:#d8c2bc;color:#b87580}
+.search-box input{color:#493631}
+.search-box input::placeholder{color:#a28f88}
+.ig-profile-strip{color:#493631;border-color:#eadbd5}
+.ig-profile-strip small,.ig-count{color:#9b8580}
+.ig-profile-dot{border-color:#d6a0a4;color:#b87580;background:#fff2ee}
+.ig-grid{gap:8px}
+.ig-grid-tile{background:#f2e5df;box-shadow:0 5px 18px #6d4b4012}
+.ig-grid-tile iframe{background:#f2e5df}
+.tile-shade{background:linear-gradient(145deg,#fff0 35%,#3a211c55);opacity:.18}
+.tile-index{color:#fff}
+.tile-open{background:#fffaf6bb;color:#593e38;border-color:#fff}
+.embed-note{color:#947f79}
+.about-section{background:#f8eeea}
+.about-image{background:#efd9d7;box-shadow:0 22px 60px #68483d1c}
+.about-image>span{color:#987d77}
+.about-copy>p:not(.eyebrow){color:#806e68}
+.about-copy .about-small{color:#9b8580!important}
+.services{background:#fffaf6}
+.service-grid{border-color:#eadbd5}
+.service-grid>div{border-color:#eadbd5}
+.service-grid h3{color:#493631}
+.service-grid p{color:#8b7771}
+.contact-section{background:radial-gradient(ellipse at 50% 100%,#f0d9d9,transparent 66%),#f8eeea}
+.contact-section>p:not(.eyebrow){color:#806e68}
+.contact-mark{color:#a08782;animation:none}
+.btn-light{background:#49332f;color:#fffaf6}
+.btn-light:hover{background:#b87580;color:#fff}
+.quiet-link,.underlined-link{color:#604a44;border-color:#cdb6ae}
+footer{background:#fffaf6;border-color:#eadbd5}
+footer>span{color:#947f79}
+.post-modal-backdrop{background:#3b2b29b8}
+.post-modal-panel{background:#fffaf6;border-color:#eadbd5;box-shadow:0 30px 100px #49332f30}
+.post-modal-close{background:#fffaf6;color:#49332f;border-color:#eadbd5}
+.post-modal-panel>a{color:#a85f6d}
+.hero-stamp,.hero-cross{display:none!important}
+@media(prefers-reduced-motion:reduce){.hero-visual,.intro-strip::after{animation:none!important}}
