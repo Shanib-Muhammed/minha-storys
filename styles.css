@@ -89,3 +89,6 @@ body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none
 @media(max-width:1000px){.ig-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:620px){.instagram-work{padding:70px 0 80px}.instagram-work .section-top{padding:0 6vw}.ig-profile-strip{margin:0 6vw 14px}.ig-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.ig-grid-tile{aspect-ratio:1/1}.ig-grid-tile iframe{top:-42px;height:calc(100% + 90px)}.tile-index{left:7px;bottom:7px;font-size:8px}.tile-open{width:25px;height:25px;right:7px;top:7px}.post-modal{padding:12px}.post-modal-panel{padding:10px;border-radius:14px}}
 @media(prefers-reduced-motion:reduce){.ig-grid-tile,.post-modal,.post-modal-panel,.tile-open{animation:none!important;transition:none!important}}
+
+/* Remove the two floating hero decorations requested */
+.hero-stamp,.hero-cross{display:none!important;}
