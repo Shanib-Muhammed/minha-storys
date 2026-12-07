@@ -1,35 +1,32 @@
 # Shiriin — Videography Portfolio
 
-A responsive, cinematic portfolio website scaffold for Shiriin (@storiesoffshiriin). It is designed as a client-facing work showcase, with Netflix-inspired horizontal project rails, category filters, project search, a video preview dialog, an about section, services and a direct Instagram enquiry path.
+A responsive, cinematic portfolio for Shiriin (@storiesoffshiriin). It includes her supplied portrait, a Netflix-inspired horizontal rail of Instagram work, project search, category filtering, an Instagram embed viewer, services, biography and contact links.
 
 ## Run locally
 
-No build step is required. Open `index.html` in a browser, or run:
+Open `index.html` in a browser, or run:
 
 ```bash
 python -m http.server 5500
 ```
 
-Then open http://localhost:5500.
+Then visit http://localhost:5500.
 
-## Add the real portfolio content
+## Instagram portfolio
 
-The current project titles, poster gradients and profile-photo blocks are design placeholders, not actual Instagram content.
+The twelve Instagram post links supplied for this portfolio are displayed as selectable poster cards. Selecting a card opens an Instagram embed inside the project viewer, with a direct link to the original post.
 
-- Replace the profile placeholders in the hero and About section with Shiriin's approved profile/portrait photo.
-- In `index.html`, each `.poster-card` is one project. Replace the sample title, category, tags and poster class/artwork with the actual project details and thumbnail.
-- Add `data-video="https://..."` to a poster card to connect its preview to an MP4, YouTube or Vimeo video. For Instagram posts/Reels, add a public post link and adjust the card action to open that link, or use Instagram's official embed.
-- Add or remove poster cards freely. Search checks the project title, category and tags; filters use `data-category` values: `reels`, `events`, `brands`, and `creative`.
-- Update the services, biography, work location, booking details and contact methods with information Shiriin confirms.
+Instagram controls whether a post can be embedded. The source account must be public and have embedding enabled; browser privacy extensions, login requirements, age gates, region restrictions or Instagram changes may prevent the inline player from loading. The direct Instagram link remains available as a fallback. A linked post may be a video, Reel, carousel or photo depending on what the creator originally published.
 
-## Instagram and permissions
+The site does not scrape Instagram, access private posts, or copy Stories/Highlights automatically. Keep the supplied portrait and linked posts only with Shiriin's permission, and confirm permission for any client/subject media shown in the portfolio.
 
-This site does not automatically copy every post, Reel, Story or Highlight from another Instagram account. Use media that Shiriin owns or has permission to publish, and get approval from clients/subjects where needed. Private content, expired Stories and Close Friends content should not be republished. Do not add Instagram passwords, session cookies or private API tokens to this static website.
+## Update the portfolio
 
-## Search visibility
-
-The page includes a descriptive title, meta description, Open Graph metadata and basic Person structured data. For stronger local search, add her confirmed service area, accurate business name, services, contact details and individual project descriptions. Do not publish invented client names, credits or locations.
+- Edit the twelve `data-instagram` URLs in `index.html` to add, remove or reorder work.
+- Replace poster gradient classes with approved project thumbnail images when available.
+- Update the bio, services, service area and booking contact details with information Shiriin confirms.
+- The supplied portrait is embedded locally in the page so it appears without a separate image host.
 
 ## Deploy
 
-The project is static and can be deployed to Vercel, Netlify or GitHub Pages. On Vercel, import this repository and use no build command with `.` as the output directory.
+The site is static and deploys from the GitHub `main` branch to Vercel automatically. No build command is required.
