@@ -17,3 +17,41 @@
 @media(max-width:1100px){.reel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}
 @media(max-width:680px){.work-section{padding:75px 6vw 90px}.reel-grid{grid-template-columns:1fr;gap:24px}.reel-card{max-width:540px;width:100%;margin-inline:auto;border-radius:22px}.reel-top{height:45px}.ig-frame{aspect-ratio:16/9}.reel-link{padding:16px 18px}}
 @media(prefers-reduced-motion:reduce){.reel-card,.reveal{transition:none;animation:none}}
+
+
+/* Motion layer — cinematic, gentle and accessible */
+html{scroll-behavior:smooth}
+body{overflow-x:hidden}
+body::before{content:"";position:fixed;inset:-25%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 12% 18%,#b77f8b16,transparent 32%),radial-gradient(ellipse at 88% 72%,#8b777f12,transparent 34%);animation:ambient-drift 22s ease-in-out infinite alternate}
+@keyframes ambient-drift{0%{transform:translate3d(-1.5%,0,0) scale(1)}100%{transform:translate3d(1.5%,-1%,0) scale(1.06)}}
+.motion-progress{position:fixed;top:0;left:0;width:100%;height:2px;z-index:1000;pointer-events:none;background:#d99ca8;transform:scaleX(0);transform-origin:left;box-shadow:0 0 12px #d99ca8aa}
+.header{transition:background .35s ease,backdrop-filter .35s ease,border-color .35s ease}
+.header.scrolled{background:#171516eF;backdrop-filter:blur(16px);border-bottom-color:#ffffff22}
+.hero-copy .eyebrow{animation:soft-rise .8s .1s both}
+.hero-copy h1{animation:soft-rise .95s .22s both}
+.hero-copy .hero-description{animation:soft-rise .9s .36s both}
+.hero-actions{animation:soft-rise .9s .5s both}
+.hero-visual{animation:hero-float 7s ease-in-out infinite}
+@keyframes soft-rise{from{opacity:0;transform:translateY(24px);filter:blur(5px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes hero-float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-9px) rotate(.35deg)}}
+.profile-photo,.about-image img{transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .9s}
+.portrait-frame:hover .profile-photo,.about-image:hover img{transform:scale(1.055);filter:saturate(1.08)}
+.btn,.header-cta,.quiet-link,.nav a{transition:transform .28s ease,color .28s ease,background .28s ease,border-color .28s ease}
+.btn:hover,.header-cta:hover{transform:translateY(-3px)}
+.reel-card{transform:translateY(0);will-change:transform}
+.reel-card .reel-top{transition:letter-spacing .4s,color .4s}
+.reel-card:hover .reel-top{letter-spacing:.2em;color:#e6b3bd}
+.reel-card::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:linear-gradient(115deg,transparent 20%,#ffffff12 48%,transparent 70%);transform:translateX(-130%);transition:transform .9s ease}
+.reel-card:hover::after{transform:translateX(130%)}
+.reveal{will-change:transform,opacity}
+.section-top h2,.about-copy h2,.services h2,.contact-section h2{transition:letter-spacing .5s ease}
+.section-top:hover h2,.about-copy:hover h2{letter-spacing:.012em}
+.hero-stamp,.contact-mark{animation:slow-turn 24s linear infinite}
+@keyframes slow-turn{to{transform:rotate(360deg)}}
+.intro-strip{position:relative;overflow:hidden}
+.intro-strip::after{content:"";position:absolute;top:0;left:-35%;width:25%;height:100%;background:linear-gradient(90deg,transparent,#ffffff0c,transparent);transform:skewX(-20deg);animation:strip-shimmer 9s ease-in-out infinite}
+@keyframes strip-shimmer{0%,55%{left:-35%}100%{left:130%}}
+.contact-section .btn{animation:contact-pulse 3.8s ease-in-out infinite}
+@keyframes contact-pulse{0%,100%{box-shadow:0 0 0 0 #d99ca800}50%{box-shadow:0 0 0 9px #d99ca812}}
+@media(hover:hover) and (pointer:fine){.reel-card:hover{transform:translateY(-9px) scale(1.012)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body::before,.hero-visual,.hero-copy .eyebrow,.hero-copy h1,.hero-copy .hero-description,.hero-actions,.hero-stamp,.contact-mark,.intro-strip::after,.contact-section .btn{animation:none!important}.reel-card,.profile-photo,.about-image img{transition:none!important}}
